@@ -8,5 +8,6 @@ description: Use when asked to commit changes or write a commit message.
    Common types: `feat`, `fix`, `docs`, `refactor`, `test`, `chore`.
 3. Keep the summary under 50 characters if posible, in the imperative mood.
 4. Add a body only if the reason for the change isn't obvious.
-5. Add co-author only if prompted to by the user. 
-6. Show the message and wait for approval before committing.
+5. Show the message and wait for approval before committing.
+6. Commit only after approval. Never add a `Co-authored-by` trailer unless
+   asked. Do not push.
